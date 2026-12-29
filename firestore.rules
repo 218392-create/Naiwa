@@ -1,0 +1,8 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{db}/documents {
+    match /users/{uid} {
+      allow get: if request.auth != null && request.auth.uid == uid && request.auth.token.email_verified == true && request.time < get(/databases/$(db)/documents/settings/demo).data.until;
+    }
+  }
+}

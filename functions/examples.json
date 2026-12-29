@@ -1,0 +1,160 @@
+{
+  "examples": {
+    "en": [
+      "I|like|apples",
+      "He|drinks|milk",
+      "We|study|Chinese",
+      "She|eats|rice",
+      "Naiwa|reads|a book",
+      "I|do not|drink|coffee",
+      "He|does not|eat|meat",
+      "She|does not|like|bananas",
+      "We|do not|watch|TV",
+      "Naiwa|does not|drink|tea"
+    ],
+    "ms": [
+      "Saya|suka|epal",
+      "Dia|minum|susu",
+      "Kami|belajar|bahasa Cina",
+      "Dia|makan|nasi",
+      "Naiwa|membaca|buku",
+      "Saya|tidak|minum|kopi",
+      "Dia|tidak|makan|daging",
+      "Dia|tidak|suka|pisang",
+      "Kami|tidak|menonton|televisyen",
+      "Naiwa|tidak|minum|teh"
+    ],
+    "ko": [
+      "저는|사과를|좋아해요",
+      "그는|우유를|마셔요",
+      "우리는|중국어를|공부해요",
+      "그녀는|밥을|먹어요",
+      "나이와는|책을|읽어요",
+      "저는|커피를|안|마셔요",
+      "그는|고기를|안|먹어요",
+      "그녀는|바나나를|안|좋아해요",
+      "우리는|텔레비전을|안|봐요",
+      "나이와는|차를|안|마셔요"
+    ],
+    "ja": [
+      "私は|りんごが|好きです",
+      "彼は|牛乳を|飲みます",
+      "私たちは|中国語を|勉強します",
+      "彼女は|ご飯を|食べます",
+      "ナイワは|本を|読みます",
+      "私は|コーヒーを|飲みません",
+      "彼は|肉を|食べません",
+      "彼女は|バナナが|好きではありません",
+      "私たちは|テレビを|見ません",
+      "ナイワは|お茶を|飲みません"
+    ]
+  },
+  "extensions": {
+    "en": [
+      "Do|you|like|cats",
+      "Does|she|drink|tea",
+      "Can|he|swim",
+      "Do|you|study|Chinese",
+      "Does|Naiwa|eat|apples",
+      "I|drink|water|every morning",
+      "She|reads|a book|today",
+      "We|go|to school|tomorrow",
+      "He|drinks|tea|in the evening",
+      "Naiwa|studies|Chinese|every day",
+      "I|have|three|books",
+      "She|has|two|cats",
+      "He|buys|a cup of|tea",
+      "Naiwa|eats|two|apples",
+      "We|have|five|pens",
+      "I|am|very|happy",
+      "She|is|very|busy",
+      "Naiwa|is|very|cute",
+      "This tea|is|very|hot",
+      "This cat|is|very|small"
+    ],
+    "ms": [
+      "Adakah|awak|suka|kucing",
+      "Adakah|dia|minum|teh",
+      "Bolehkah|dia|berenang",
+      "Adakah|kamu semua|belajar|bahasa Cina",
+      "Adakah|Naiwa|makan|epal",
+      "Saya|minum|air|setiap pagi",
+      "Dia|membaca|buku|hari ini",
+      "Kami|ke sekolah|esok",
+      "Dia|minum|teh|pada waktu malam",
+      "Naiwa|belajar|bahasa Cina|setiap hari",
+      "Saya|ada|tiga|buah buku",
+      "Dia|ada|dua|ekor kucing",
+      "Dia|membeli|secawan|teh",
+      "Naiwa|makan|dua|biji epal",
+      "Kami|ada|lima|batang pen",
+      "Saya|sangat|gembira",
+      "Dia|sangat|sibuk",
+      "Naiwa|sangat|comel",
+      "Teh ini|sangat|panas",
+      "Kucing ini|sangat|kecil"
+    ],
+    "ko": [
+      "고양이를|좋아해요",
+      "그녀는|차를|마셔요",
+      "그는|수영할 수|있어요",
+      "여러분은|중국어를|공부해요",
+      "나이와는|사과를|먹어요",
+      "저는|매일 아침|물을|마셔요",
+      "그녀는|오늘|책을|읽어요",
+      "우리는|내일|학교에|가요",
+      "그는|밤에|차를|마셔요",
+      "나이와는|매일|중국어를|공부해요",
+      "저는|책이|세 권|있어요",
+      "그녀는|고양이를|두 마리|키워요",
+      "그는|차를|한 잔|사요",
+      "나이와는|사과를|두 개|먹어요",
+      "우리는|펜이|다섯 자루|있어요",
+      "저는|아주|기뻐요",
+      "그녀는|아주|바빠요",
+      "나이와는|아주|귀여워요",
+      "이 차는|아주|뜨거워요",
+      "이 고양이는|아주|작아요"
+    ],
+    "ja": [
+      "猫が|好きです|か",
+      "彼女は|お茶を|飲みます|か",
+      "彼は|泳げます|か",
+      "皆さんは|中国語を|勉強しています|か",
+      "ナイワは|りんごを|食べます|か",
+      "私は|毎朝|水を|飲みます",
+      "彼女は|今日|本を|読みます",
+      "私たちは|明日|学校に|行きます",
+      "彼は|夜に|お茶を|飲みます",
+      "ナイワは|毎日|中国語を|勉強します",
+      "私は|本を|三冊|持っています",
+      "彼女は|猫を|二匹|飼っています",
+      "彼は|お茶を|一杯|買います",
+      "ナイワは|りんごを|二つ|食べます",
+      "私たちは|ペンを|五本|持っています",
+      "私は|とても|嬉しいです",
+      "彼女は|とても|忙しいです",
+      "ナイワは|とても|かわいいです",
+      "このお茶は|とても|熱いです",
+      "この猫は|とても|小さいです"
+    ]
+  },
+  "patterns": {
+    "en": [
+      "I + like + apples",
+      "I + do not + like + apples"
+    ],
+    "ms": [
+      "Saya + suka + epal",
+      "Saya + tidak + suka + epal"
+    ],
+    "ko": [
+      "저는 + 사과를 + 좋아해요",
+      "저는 + 사과를 + 안 + 좋아해요"
+    ],
+    "ja": [
+      "私は + りんごが + 好きです",
+      "私は + りんごが + 好きではありません"
+    ]
+  }
+}

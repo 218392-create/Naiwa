@@ -1,0 +1,23 @@
+node_modules/
+dist/
+.env*
+.firebase/
+*.log
+
+
+# Local Firebase project and operator tools
+.firebaserc
+src/config.json
+tools/setup.cjs
+tools/showcase.cjs
+tools/smoke.mjs
+*.pem
+*.key
+*serviceAccount*.json
+*firebase-adminsdk*.json
+.runtimeconfig.json
+.vscode/
+.idea/
+.DS_Store
+
+.secret.local

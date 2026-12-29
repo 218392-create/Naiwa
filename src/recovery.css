@@ -1,0 +1,10 @@
+.recovery fieldset{border:0;padding:0;margin:0;min-width:0}
+.recovery p{overflow-wrap:anywhere;line-height:1.45}
+.recovery select{background:#fffdf6;font-weight:700;text-overflow:ellipsis}
+.recovery .question{border-top:1px solid #0002;padding-top:12px}
+.recovery .question label{margin:12px 0 20px}
+.recovery h2,.verifyPanel h2{font-size:clamp(30px,6vw,46px);overflow-wrap:anywhere}
+.verifyPanel{display:grid;gap:18px;overflow-wrap:anywhere}
+.verifyPanel p{line-height:1.5;margin:0}
+.verifyPanel button:disabled{opacity:.55;cursor:default}
+.verifyPanel button:last-child{text-decoration:underline}

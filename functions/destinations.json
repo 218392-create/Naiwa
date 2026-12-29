@@ -1,0 +1,16 @@
+{
+  "vocabulary": ["lessons", "vocabulary"],
+  "grammar": ["lessons", "grammar"],
+  "games": ["games"],
+  "builder": ["games", "builder"],
+  "mistakes": ["review", "mistakes"],
+  "grammarReview": ["review", "grammar"],
+  "favorites": ["review", "favorites"],
+  "cup": ["events", "cup"],
+  "daily": ["events", "daily"],
+  "leaderboard": ["events", "leaderboard"],
+  "progress": ["profile", "progress"],
+  "badges": ["profile", "badges"],
+  "rewards": ["profile", "rewards"],
+  "settings": ["settings"]
+}

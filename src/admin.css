@@ -1,0 +1,20 @@
+.adminBlock,.adminVerify{margin:20px 0;font-size:16px;letter-spacing:0}
+.adminVerify button,.adminStats button{padding:10px 0;border-bottom:1px solid}
+.adminEntry{display:flex;align-items:center;gap:12px;text-align:left}
+.adminEntry span{background:var(--yellow);border:1px solid;border-radius:30px;padding:7px 12px;font-size:14px}
+.adminEntry svg{width:18px;flex:none}
+.adminEntry[aria-expanded=true] svg{transform:rotate(180deg)}
+.adminStats{padding:clamp(14px,3vw,28px);background:#fffef8;border:1.5px solid;border-radius:24px;margin-top:14px}
+.adminStats .row{flex-wrap:wrap;gap:6px}
+.adminVerify button{margin-right:12px}
+.adminStats dl{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:20px 0}
+.adminStats dl div{padding:clamp(12px,2vw,22px);background:var(--paper);border-radius:16px;display:flex;flex-direction:column;gap:6px}
+.adminStats dl div:first-child{background:var(--yellow)}
+.adminStats dt{font-size:14px;line-height:1.3}
+.adminStats dd{font-size:clamp(26px,4vw,38px);letter-spacing:-.05em;margin:auto 0 0}
+.adminStats h3{font-size:22px;margin:22px 0 12px}
+.modeStat{margin:12px 0}
+.modeStat progress{width:100%;height:10px;accent-color:#5eaf2d}
+.adminStats small{display:block;font-weight:500;line-height:1.45}
+.checkedAt{margin-top:12px}
+.checkedAt:before{content:'';display:inline-block;border-radius:100%;width:9px;height:9px;margin-right:6px;background:#5eaf2d}

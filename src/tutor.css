@@ -1,0 +1,34 @@
+.askNaiwa,.tutor{position:fixed;inset:auto max(16px,env(safe-area-inset-right)) max(18px,env(safe-area-inset-bottom)) auto;margin:0;color:#15160e;letter-spacing:0}
+.askNaiwa{z-index:8;width:68px;height:68px;border-radius:50%;background:var(--yellow);border:2px solid;box-shadow:0 4px 0 #15160e}
+.tutorFace{display:block;background:var(--yellow) url('/covers.png') 0 0/300% 200%;border-radius:50%;width:100%;height:100%}
+.askNaiwa b{position:absolute;right:-4px;bottom:-4px;border-radius:14px;padding:4px 7px;background:#10110e;color:var(--yellow);font:bold 13px Arial}
+.askNaiwa:hover{transform:translateY(-4px)}
+.tutor{width:min(390px,calc(100vw - 32px));max-width:none;max-height:none;border:2px solid;padding:0;border-radius:24px;background:var(--paper);box-shadow:0 8px 32px #0002;font:500 15px/1.42 Arial,sans-serif}
+.tutor::backdrop{background:#14140a22}
+.tutor section{display:flex;flex-direction:column;height:min(545px,85dvh);overflow:auto}
+.tutor .tutorHead{display:flex;align-items:center;flex-wrap:nowrap;justify-content:flex-start;gap:12px;height:auto;min-height:0;padding:16px;background:var(--yellow);flex:none}
+.tutorHead .tutorFace{width:46px;height:46px;border:1px solid}
+.tutorHead strong{font-size:20px;letter-spacing:-.04em}
+.tutorHead small{display:block}
+.tutorHead button{margin-left:auto;width:40px;height:40px;font-size:28px}
+.tutorTopic{padding:9px 16px;border-bottom:1px solid #0002;font-weight:bold;font-size:13px}
+.chatLog{overflow:auto;flex:1;min-height:84px;padding:14px;overscroll-behavior:contain}
+.chatLog p{padding:10px 14px;background:white;max-width:94%;margin:0 0 12px;width:fit-content;border-radius:16px 16px 16px 3px;white-space:pre-wrap;overflow-wrap:anywhere}
+.chatLog .mine{margin-left:auto;background:#ffdf55;border-radius:16px 16px 3px 16px}
+.tutor .suggestions{display:flex;gap:6px;flex-wrap:wrap;padding:0 14px}
+.suggestions button{font:bold 13px/1.25 Arial,sans-serif;border:1px solid;border-radius:20px;padding:8px 11px}
+.suggestions button:hover{background:var(--yellow)}
+.tutor form{display:flex;margin:12px 14px 8px;align-items:center;padding:5px 5px 5px 12px;border-radius:28px;border:1.5px solid;background:white}
+.tutor form input{background:none;font:normal 16px Arial;padding:6px;margin:0;min-width:0;flex:1;border:none}
+.tutor form button{display:grid;place-items:center;background:black;color:white;border-radius:50%;width:40px;height:40px}
+.tutor button:disabled{opacity:.45}
+.aiNote{padding:0 16px 14px;font-size:11px;color:#514f42}
+body:has(.askNaiwa) main{padding-bottom:82px}
+@media(max-width:960px){.askNaiwa{width:54px;height:54px}.tutor .tutorHead{padding:10px 14px}}
+@media(max-width:960px) and (min-height:460px){body:has(.askNaiwa) .panel{padding-bottom:12px}}
+
+.tutor .guideLink{display:flex;align-items:center;gap:8px;background:var(--yellow);padding:10px 14px;border-radius:18px;margin:0 0 14px;font-weight:700;text-align:left}
+.guideLink svg{width:18px;flex:none}
+.suggestions .guideToggle{background:#e0f4c9}
+.suggestions .guideToggle[aria-expanded=true]{background:#14140a;color:white}
+.tutor .suggestions{max-height:26dvh;overflow-y:auto;flex-shrink:0}

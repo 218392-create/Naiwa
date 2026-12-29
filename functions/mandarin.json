@@ -1,0 +1,72 @@
+{
+  "units": [
+    {
+      "name": "Word order",
+      "zh": "基本语序",
+      "pattern": "Subject + verb + object",
+      "tip": "Start with who does the action. Put the action next and its object last."
+    },
+    {
+      "name": "Negatives",
+      "zh": "否定句",
+      "pattern": "Subject + 不 + verb + object",
+      "tip": "Put 不 before the verb to negate a habit or preference."
+    },
+    {
+      "name": "Yes or no?",
+      "zh": "疑问句",
+      "pattern": "Statement + 吗？",
+      "tip": "Keep the statement in its usual order. Add 吗 at the end to ask a yes-or-no question."
+    },
+    {
+      "name": "Time expressions",
+      "zh": "时间表达",
+      "pattern": "Subject + time + verb + object",
+      "tip": "Place the time before the verb. It can also come before the subject."
+    },
+    {
+      "name": "Measure words",
+      "zh": "量词",
+      "pattern": "Subject + verb + number + measure word + noun",
+      "tip": "Match the measure word to the noun. Use 本 for books, 只 for cats, 杯 for cups, 个 for apples and 支 for pens."
+    },
+    {
+      "name": "Describing things",
+      "zh": "形容词谓语",
+      "pattern": "Subject + 很 + adjective",
+      "tip": "Use 很 before the adjective in a simple description. You don’t need 是 here."
+    }
+  ],
+  "rows": [
+    "我 喜欢 苹果|I like apples.",
+    "他 喝 牛奶|He drinks milk.",
+    "我们 学 中文|We study Chinese.",
+    "她 吃 米饭|She eats rice.",
+    "奶蛙 看 书|Naiwa reads a book.",
+    "我 不 喝 咖啡|I don’t drink coffee.",
+    "他 不 吃 肉|He doesn’t eat meat.",
+    "她 不 喜欢 香蕉|She doesn’t like bananas.",
+    "我们 不 看 电视|We don’t watch TV.",
+    "奶蛙 不 喝 茶|Naiwa doesn’t drink tea.",
+    "你 喜欢 猫 吗|Do you like cats?",
+    "她 喝 茶 吗|Does she drink tea?",
+    "他 会 游泳 吗|Can he swim?",
+    "你们 学 中文 吗|Do you study Chinese?",
+    "奶蛙 吃 苹果 吗|Does Naiwa eat apples?",
+    "我 每天早上 喝 水|I drink water every morning.",
+    "她 今天 看 书|She’s reading a book today.",
+    "我们 明天 去 学校|We’re going to school tomorrow.",
+    "他 晚上 喝 茶|He drinks tea in the evening.",
+    "奶蛙 每天 学 中文|Naiwa studies Chinese every day.",
+    "我 有 三 本 书|I have three books.",
+    "她 有 两 只 猫|She has two cats.",
+    "他 买 一 杯 茶|He buys a cup of tea.",
+    "奶蛙 吃 两 个 苹果|Naiwa eats two apples.",
+    "我们 有 五 支 笔|We have five pens.",
+    "我 很 开心|I am happy.",
+    "她 很 忙|She is busy.",
+    "奶蛙 很 可爱|Naiwa is cute.",
+    "这杯茶 很 热|This cup of tea is hot.",
+    "这只猫 很 小|This cat is small."
+  ]
+}

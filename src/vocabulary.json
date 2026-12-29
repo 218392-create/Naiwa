@@ -1,0 +1,365 @@
+{
+  "rows": [
+    [
+      "Hello|~, I’m Naiwa.",
+      "Helo|~, saya Naiwa.",
+      "안녕하세요|~, 저는 나이와예요.",
+      "こんにちは|~、ナイワです。"
+    ],
+    [
+      "Thank you|~ for the gift.",
+      "Terima kasih|~ atas hadiah itu.",
+      "감사합니다|선물 ~.",
+      "ありがとう|プレゼントを~。"
+    ],
+    [
+      "Goodbye|~, see you tomorrow!",
+      "Selamat tinggal|~, jumpa esok!",
+      "안녕히 가세요|~, 내일 봐요!",
+      "さようなら|~、また明日！"
+    ],
+    [
+      "Sorry|~ I’m late.",
+      "Maaf|~, saya lewat.",
+      "미안해요|늦어서 ~.",
+      "ごめんなさい|遅れて~。"
+    ],
+    [
+      "It’s OK|~, don’t worry.",
+      "Tak apa|~, jangan risau.",
+      "괜찮아요|~, 걱정하지 마세요.",
+      "大丈夫です|~、心配しないで。"
+    ],
+    [
+      "You’re welcome|~, happy to help.",
+      "Sama-sama|~, saya gembira dapat membantu.",
+      "천만에요|~, 도움이 돼서 기뻐요.",
+      "どういたしまして|~、お役に立ててうれしいです。"
+    ],
+    [
+      "Good morning|~, teacher!",
+      "Selamat pagi|~, cikgu!",
+      "좋은 아침이에요|선생님, ~!",
+      "おはようございます|先生、~！"
+    ],
+    [
+      "Good night|~, sweet dreams!",
+      "Selamat malam|~, mimpi indah!",
+      "잘 자요|~, 좋은 꿈 꿔요!",
+      "おやすみなさい|~、いい夢を！"
+    ],
+    [
+      "Please|~ sit down.",
+      "Sila|~ duduk.",
+      "주세요|앉아 ~.",
+      "ください|座って~。"
+    ],
+    [
+      "Welcome|~ to my home.",
+      "Selamat datang|~ ke rumah saya.",
+      "환영합니다|우리 집에 오신 것을 ~.",
+      "ようこそ|我が家へ~。"
+    ],
+    [
+      "water|I want some ~.",
+      "air|Saya mahu ~.",
+      "물|~을 마시고 싶어요.",
+      "水|~が飲みたいです。"
+    ],
+    [
+      "tea|I like drinking ~.",
+      "teh|Saya suka minum ~.",
+      "차|저는 ~를 마시는 걸 좋아해요.",
+      "お茶|~を飲むのが好きです。"
+    ],
+    [
+      "milk|I drink ~ in the morning.",
+      "susu|Saya minum ~ pada waktu pagi.",
+      "우유|아침에 ~를 마셔요.",
+      "牛乳|朝、~を飲みます。"
+    ],
+    [
+      "milk tea|She bought a cup of ~.",
+      "teh susu|Dia membeli secawan ~.",
+      "밀크티|그녀는 ~ 한 잔을 샀어요.",
+      "ミルクティー|彼女は~を一杯買いました。"
+    ],
+    [
+      "coffee|This ~ is bitter.",
+      "kopi|Secawan ~ ini pahit.",
+      "커피|이 ~는 써요.",
+      "コーヒー|この~は苦いです。"
+    ],
+    [
+      "rice|I want some ~.",
+      "nasi|Saya mahu makan ~.",
+      "밥|~을 먹고 싶어요.",
+      "ご飯|~が食べたいです。"
+    ],
+    [
+      "noodles|The ~ are hot.",
+      "mi|Hidangan ~ ini panas.",
+      "국수|~가 뜨거워요.",
+      "麺|~が熱いです。"
+    ],
+    [
+      "bread|I bought ~.",
+      "roti|Saya membeli ~.",
+      "빵|~을 샀어요.",
+      "パン|~を買いました。"
+    ],
+    [
+      "egg|I ate an ~.",
+      "telur|Saya makan sebiji ~.",
+      "달걀|~ 하나를 먹었어요.",
+      "卵|~を一つ食べました。"
+    ],
+    [
+      "apple|This ~ is sweet.",
+      "epal|Buah ~ ini manis.",
+      "사과|이 ~는 달아요.",
+      "りんご|この~は甘いです。"
+    ],
+    [
+      "cat|The ~ is sleeping.",
+      "kucing|Seekor ~ sedang tidur.",
+      "고양이|~가 자고 있어요.",
+      "猫|~が寝ています。"
+    ],
+    [
+      "dog|The ~ is running.",
+      "anjing|Seekor ~ sedang berlari.",
+      "개|~가 달리고 있어요.",
+      "犬|~が走っています。"
+    ],
+    [
+      "frog|A ~ can jump.",
+      "katak|Seekor ~ boleh melompat.",
+      "개구리|~는 뛸 수 있어요.",
+      "カエル|~は跳べます。"
+    ],
+    [
+      "fish|The ~ is swimming in the water.",
+      "ikan|Seekor ~ berenang di dalam air.",
+      "물고기|~가 물속에서 헤엄쳐요.",
+      "魚|~が水の中を泳いでいます。"
+    ],
+    [
+      "bird|There is a ~ in the tree.",
+      "burung|Ada seekor ~ di atas pokok.",
+      "새|나무 위에 ~가 있어요.",
+      "鳥|木の上に~がいます。"
+    ],
+    [
+      "rabbit|A ~ likes grass.",
+      "arnab|Seekor ~ suka makan rumput.",
+      "토끼|~는 풀을 좋아해요.",
+      "うさぎ|~は草が好きです。"
+    ],
+    [
+      "panda|A ~ eats bamboo.",
+      "panda|Seekor ~ makan buluh.",
+      "판다|~는 대나무를 먹어요.",
+      "パンダ|~は竹を食べます。"
+    ],
+    [
+      "horse|That ~ runs fast.",
+      "kuda|Seekor ~ itu berlari pantas.",
+      "말|저 ~은 빨리 달려요.",
+      "馬|あの~は速く走ります。"
+    ],
+    [
+      "elephant|The ~ has a long trunk.",
+      "gajah|Belalai ~ itu panjang.",
+      "코끼리|~의 코는 길어요.",
+      "象|~の鼻は長いです。"
+    ],
+    [
+      "tiger|I saw a ~.",
+      "harimau|Saya nampak seekor ~.",
+      "호랑이|~를 봤어요.",
+      "トラ|~を見ました。"
+    ],
+    [
+      "one|Add ~ to two to get three.",
+      "Satu|~ tambah dua sama dengan tiga.",
+      "하나|~ 더하기 둘은 셋이에요.",
+      "一|~足す二は三です。"
+    ],
+    [
+      "two|One plus one equals ~.",
+      "Dua|Satu tambah satu sama dengan ~.|dua",
+      "둘|하나 더하기 하나는 ~이에요.",
+      "二|一足す一は~です。"
+    ],
+    [
+      "three|I have ~ books.",
+      "Tiga|Saya ada ~ buah buku.|tiga",
+      "셋|저는 책이 ~ 권 있어요.|세",
+      "三|私は本を~冊持っています。"
+    ],
+    [
+      "four|There are ~ apples on the table.",
+      "Empat|Ada ~ biji epal di atas meja.|empat",
+      "넷|책상 위에 사과가 ~ 개 있어요.|네",
+      "四|机の上にりんごが~つあります。"
+    ],
+    [
+      "five|It’s ~ o’clock.",
+      "Lima|Sekarang pukul ~.|lima",
+      "다섯|지금은 ~ 시예요.",
+      "五|今は~時です。"
+    ],
+    [
+      "six|I have ~ pens.",
+      "Enam|Saya ada ~ batang pen.|enam",
+      "여섯|저는 펜이 ~ 자루 있어요.",
+      "六|私はペンを~本持っています。"
+    ],
+    [
+      "seven|A week has ~ days.",
+      "Tujuh|Seminggu ada ~ hari.|tujuh",
+      "일곱|일주일은 ~ 날이에요.",
+      "七|一週間は~日です。"
+    ],
+    [
+      "eight|My class starts at ~.",
+      "Lapan|Kelas saya bermula pada pukul ~.|lapan",
+      "여덟|저는 ~ 시에 수업을 들어요.",
+      "八|私の授業は~時に始まります。"
+    ],
+    [
+      "nine|She’s ~ years old.",
+      "Sembilan|Dia berumur ~ tahun tahun ini.|sembilan",
+      "아홉|그녀는 올해 ~ 살이에요.",
+      "九|彼女は今年~歳です。"
+    ],
+    [
+      "ten|I have ~ yuan.",
+      "Sepuluh|Saya ada ~ yuan.|sepuluh",
+      "열|저는 ~ 위안이 있어요.|십",
+      "十|私は~元持っています。"
+    ],
+    [
+      "get up|I ~ at seven.",
+      "Bangun tidur|Saya ~ pada pukul tujuh.|bangun",
+      "일어나다|저는 일곱 시에 ~.|일어나요",
+      "起きる|私は七時に~。|起きます"
+    ],
+    [
+      "brush my teeth|I ~ before bed.",
+      "Gosok gigi|~ sebelum tidur.",
+      "이를 닦다|자기 전에 ~.|이를 닦아야 해요",
+      "歯を磨く|寝る前に~。|歯を磨きましょう"
+    ],
+    [
+      "eat a meal|Let’s ~ together.",
+      "Makan|Mari kita ~ bersama.|makan",
+      "밥을 먹다|우리 같이 ~.|밥을 먹어요",
+      "食事をする|一緒に~。|食事をしましょう"
+    ],
+    [
+      "drink water|Remember to ~.",
+      "Minum air|Ingat untuk ~.|minum air",
+      "물을 마시다|~ 걸 잊지 마세요.|물 마시는",
+      "水を飲む|~のを忘れないでください。"
+    ],
+    [
+      "attend class|I’m going to ~.",
+      "Menghadiri kelas|Saya hendak ~.|pergi ke kelas",
+      "수업을 듣다|이제 ~ 가요.|수업을 들으러",
+      "授業を受ける|これから~。|授業に行きます"
+    ],
+    [
+      "read a book|I ~ at home.",
+      "Membaca buku|Saya ~ di rumah.|membaca buku",
+      "책을 읽다|저는 집에서 ~.|책을 읽어요",
+      "本を読む|私は家で~。|本を読みます"
+    ],
+    [
+      "walk|I ~ to school.",
+      "Berjalan kaki|Saya ~ ke sekolah.|berjalan kaki",
+      "걷다|학교에 ~.|걸어가요",
+      "歩く|学校まで~行きます。|歩いて"
+    ],
+    [
+      "run|I ~ every day.",
+      "Berlari|Saya ~ setiap hari.|berlari",
+      "달리다|저는 매일 ~.|달려요",
+      "走る|私は毎日~。|走ります"
+    ],
+    [
+      "take a shower|I ~ in the evening.",
+      "Mandi|Saya ~ pada waktu malam.|mandi",
+      "샤워하다|저는 밤에 ~.|샤워해요",
+      "シャワーを浴びる|私は夜に~。|シャワーを浴びます"
+    ],
+    [
+      "sleep|I’m going to ~.",
+      "Tidur|Saya hendak ~.|tidur",
+      "자다|이제 ~.|자려고 해요",
+      "寝る|もう~。|寝ます"
+    ],
+    [
+      "happy|I’m ~ today.",
+      "Gembira|Saya sangat ~ hari ini.|gembira",
+      "기쁘다|오늘은 정말 ~.|기뻐요",
+      "嬉しい|今日はとても~です。"
+    ],
+    [
+      "sad|He’s a little ~.",
+      "Sedih|Dia agak ~.|sedih",
+      "슬프다|그는 조금 ~.|슬퍼해요",
+      "悲しい|彼は少し~。|悲しんでいます"
+    ],
+    [
+      "angry|Don’t be ~.",
+      "Marah|Jangan ~.|marah",
+      "화나다|~.|화내지 마세요",
+      "怒る|すぐに~。|怒らないでください"
+    ],
+    [
+      "scared|I’m a little ~.",
+      "Takut|Saya agak ~.|takut",
+      "무섭다|조금 ~.|무서워요",
+      "怖い|少し~です。"
+    ],
+    [
+      "nervous|I feel ~ before exams.",
+      "Gementar|Saya sangat ~ sebelum peperiksaan.|gementar",
+      "긴장하다|시험 전에 많이 ~.|긴장해요",
+      "緊張する|試験の前はとても~。|緊張します"
+    ],
+    [
+      "excited|The children are ~.",
+      "Teruja|Kanak-kanak sangat ~.|teruja",
+      "신나다|아이들이 아주 ~.|신났어요",
+      "わくわくする|子どもたちはとても~。|わくわくしています"
+    ],
+    [
+      "surprised|She looks ~.",
+      "Terkejut|Dia kelihatan sangat ~.|terkejut",
+      "놀라다|그녀는 많이 ~ 것 같아요.|놀란",
+      "驚く|彼女はとても~ようです。|驚いている"
+    ],
+    [
+      "shy|The child is ~.",
+      "Malu|Anak kecil itu sangat ~.|pemalu",
+      "부끄럽다|그 아이는 ~.|부끄러움을 많이 타요",
+      "恥ずかしい|その子はとても~です。|恥ずかしがり屋"
+    ],
+    [
+      "worried|I’m ~ about you.",
+      "Risau|Saya sangat ~ tentang awak.|risau",
+      "걱정하다|당신이 정말 ~.|걱정돼요",
+      "心配する|あなたのことがとても~です。|心配"
+    ],
+    [
+      "relax|Music helps me ~.",
+      "Bertenang|Mendengar muzik membuat saya ~.|berasa tenang",
+      "긴장을 풀다|음악을 들으면 ~.|긴장이 풀려요",
+      "リラックスする|音楽を聴くと~。|リラックスできます"
+    ]
+  ],
+  "numberExample": "一加一等于二。"
+}

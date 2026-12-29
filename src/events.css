@@ -1,0 +1,141 @@
+/* Extend the paper, ink and yellow game screens. */
+.panel.events{width:min(91%,990px);margin-top:clamp(24px,5svh,64px);font-size:1rem;letter-spacing:-.02em;color:var(--ink)}
+.events :is(button,select),.eventResults button{min-height:44px}
+.events p,.events small{font-weight:500;line-height:1.45;color:var(--quiet);letter-spacing:0}
+.events small{font-size:.8125rem}
+.eventHead,.eventNav,.arenaLabel,.eventNav button,.arenaLabel button,.entryActions,.cupBonus,.goalProgress,.cupRanks li,.rankSummary,.collected,.eventResults,.eventResults button,.prize button,.wallet,.modeChoice,.badgeItem,.prize{display:flex;align-items:center;gap:8px}
+.eventHead{margin-bottom:24px;justify-content:space-between}
+.eventNav{gap:24px}
+.eventNav button{color:var(--quiet);position:relative}
+.eventNav button[aria-current],.eventNav button:hover{color:var(--ink)}
+.eventNav button[aria-current]:after{content:'';position:absolute;bottom:0;left:0;right:0;height:3px;background:var(--ink)}
+.eventNav button[aria-current] svg{fill:var(--yellow)}
+.cupBanner{position:relative;isolation:isolate;background:var(--yellow);border-radius:28px;overflow:hidden;padding:32px}
+.cupBanner>div{width:57%}
+.arenaLabel{font-weight:700;min-height:32px;flex-wrap:wrap}
+.arenaLabel>span,.arenaLabel>button{margin-left:auto}
+.arenaLabel>button{font-size:.8125rem;gap:4px}
+.arenaLabel>button:hover,.again{text-decoration:underline}
+.events .cupBanner h2{font-size:clamp(3rem,6vw,5rem);line-height:1;letter-spacing:-.072em;margin:16px 0}
+.cupBanner p,.cupBanner small{color:var(--ink)}
+.cupBanner .pill:hover{background:var(--paper)}
+.cupBonus{margin-top:8px}
+.entryActions{margin-top:24px;gap:16px;flex-wrap:wrap}
+.entryActions small{max-width:200px}
+.cupArt{position:absolute;z-index:-1;width:46%;right:0;bottom:-1%;pointer-events:none}
+.cupArt img{display:block;width:100%;aspect-ratio:3/2;transform-origin:50% 90%;animation:breathe 4s ease infinite}
+.sparkles{position:absolute;inset:0;width:100%;height:100%;animation:twinkle 3s ease-in-out infinite}
+@keyframes twinkle{50%{transform:scale(1.045) rotate(-2deg)}}
+.cupSplit,.modeList,.prizeList{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:48px}
+.cupSplit,.cupModes{margin-top:32px}
+.cupSplit>section,.cupModes,.badgeItem,.modeChoice,.cupRanks li,.prize{border-top:1px solid var(--line);padding-block:16px}
+.cupSplit>section{border-top:2px solid var(--ink);padding-top:8px}
+.daily .arenaLabel{min-height:44px}
+.daily .arenaLabel span,.trophyCase .arenaLabel span,.cupModes .arenaLabel span{background:var(--yellow);border-radius:40px;padding:4px 12px}
+.events h3{font-size:1.75rem;line-height:1.15;margin:16px 0 8px;letter-spacing:-.05em}
+.daily p,.cupModes p,.events .cupRanks p{margin:8px 0}
+.daily>small{display:block;margin-top:8px}
+.goalProgress{margin-top:16px;gap:16px}
+.goalProgress progress{flex:1;min-width:0;appearance:none;height:8px;border:none;border-radius:8px;overflow:hidden;background:var(--line)}
+.goalProgress progress::-webkit-progress-bar{background:transparent}
+.goalProgress progress::-webkit-progress-value{background:var(--ink)}
+.goalProgress progress::-moz-progress-bar{background:var(--ink)}
+.cupModes{padding-bottom:0}
+.modeChoice,.badgeItem,.prize{gap:16px}
+.modeChoice div,.badgeItem>div:nth-child(2),.prize div{flex:1}
+.modeChoice small,.prize small,.wallet strong{display:block;margin-top:4px}
+.modeChoice button,.place,.rosette{display:grid;place-items:center;flex-shrink:0;border-radius:50%}
+.modeChoice button{width:44px;background:var(--ink);color:white}
+.modeChoice button:hover{background:var(--yellow);color:var(--ink)}
+.modeChoice select{width:40%;margin:0;padding:8px;font:inherit;border:1px solid var(--line);border-radius:12px;background:transparent;color:inherit}
+.cupRanks ol{margin:8px 0 0;padding:0;font-variant-numeric:tabular-nums}
+.cupRanks li{padding:8px 0;gap:16px}
+.cupRanks li.isMe{background:var(--yellow);border-radius:12px;padding-inline:8px;border-color:transparent}
+.cupRanks li strong{margin-left:auto;padding-right:8px}
+.cupRanks li small{margin-left:4px}
+.podium{display:flex;align-items:center;gap:4px;font-size:.8125rem;margin-top:4px;font-weight:600}
+.podium svg{fill:var(--yellow)}
+.cupAvatar{width:44px;height:auto;border-radius:50%;overflow:hidden;background:var(--yellow)}
+.place{min-width:32px;height:32px;font-size:1rem}
+.topPlace{background:var(--ink);color:var(--paper)}
+.cupRanks li:first-child .topPlace{color:var(--yellow)}
+.rankSummary,.wallet{justify-content:space-between;padding:24px;border-radius:20px;background:var(--yellow);margin:24px 0}
+.events>.cupRanks,.trophyCase{max-width:760px;margin:auto}
+.trophyCase .arenaLabel{margin-bottom:16px}
+.badgeItem p{margin-top:4px}
+.rosette{width:64px;height:64px;background:#0000000c;color:var(--quiet)}
+.rosette svg{width:32px;height:32px}
+.hasBadge .rosette{background:var(--yellow);color:var(--ink);animation:popMatch .35s}
+.hasBadge small{color:var(--ink);font-weight:bold}
+.wallet{gap:32px}
+.wallet p{max-width:66%;color:var(--ink)}
+.wallet small{color:var(--ink)}
+.wallet strong{font-size:1.75rem;white-space:nowrap}
+.prize .cupAvatar,.prizeDialog .cupAvatar{width:80px}
+.prize button{justify-content:center}
+.prize .lockedPrize,.prize .selectedPrize{font-size:.8125rem;max-width:38%;color:var(--quiet)}
+.prize .selectedPrize{color:var(--ink)}
+.prizeDialog button{min-width:88px}
+.profilePrize .cupAvatar{width:clamp(84px,12vw,124px)}
+.eventResults{margin-top:16px;flex-wrap:wrap;gap:8px 24px;font-size:1rem}
+.eventResults button{text-align:left}
+.eventResults button:hover{text-decoration:underline}
+.eventResults button svg:first-child{fill:var(--yellow)}
+.eventResults span{background:var(--yellow);border-radius:32px;padding:8px 16px}
+@media(max-width:1120px){
+  header nav{gap:1.8vw;font-size:1rem}
+  header{gap:16px}
+  .languages{font-size:1rem;gap:8px}
+}
+@media(max-width:920px){
+  header .brand span{display:none}
+  .modeList,.prizeList{column-gap:24px}
+  .cupBanner{padding:24px}
+  .eventNav{gap:16px}
+  .prize .cupAvatar{width:64px}
+}
+@media(max-width:800px){
+  header nav{gap:4px;font-size:clamp(13px,3.35vw,16px);flex-wrap:wrap}
+  header{gap:4px}
+  .languages{gap:6px}
+  .eventHead{margin-bottom:16px}
+  .cupSplit,.modeList,.prizeList{grid-template-columns:1fr}
+  .cupSplit,.cupModes{margin-top:24px}
+  .cupSplit{row-gap:8px}
+  .eventNav{justify-content:space-between;gap:8px;flex:1}
+  .eventNav button{font-size:.8125rem;flex-direction:column;justify-content:center;gap:4px;padding:8px 0}
+  .eventNav svg{width:24px;height:24px}
+  .eventHead .xpTotal{margin-left:16px;font-size:1rem}
+}
+@media(max-width:600px){
+  .eventHead .xpTotal{display:none}
+  .events .cupBanner h2{font-size:clamp(2rem,9vw,3rem);margin:8px 0 16px}
+  .cupBanner{padding:16px;border-radius:20px}
+  .cupBanner>div{width:100%}
+  .cupBanner .arenaLabel{font-size:.8125rem}
+  .cupBanner .arenaLabel{flex-wrap:nowrap;line-height:1.4}
+  .cupArt{position:relative;float:right;bottom:auto;width:52%;margin:0 -12px 4px 4px}
+  .cupBonus{clear:both;padding-top:16px;margin-top:0}
+  .entryActions{gap:8px;margin-top:16px}
+  .entryActions small{flex:1}
+  .entryActions .pill{padding:12px 16px}
+  .wallet{display:block;padding:16px}
+  .wallet p{margin-top:8px;max-width:none}
+  .modeChoice,.badgeItem,.prize,.cupRanks li{gap:8px}
+  .rosette{width:44px;height:44px}
+  .rosette svg{width:24px;height:24px}
+  .prize .cupAvatar{width:56px}
+  .prize .pill{padding:8px 12px;max-width:40%}
+  .badgeItem small{max-width:26%}
+  .modeChoice{display:grid;grid-template-columns:minmax(0,1fr) 44px}
+  .modeChoice div{display:flex;align-items:center;justify-content:space-between;gap:8px;grid-column:1/-1}
+  .modeChoice small{white-space:nowrap}
+  .modeChoice select{width:100%}
+  .cupRanks li small{display:block;margin:0}
+}
+@media(max-width:375px){
+  header nav{font-size:.8125rem}
+  .eventNav{gap:4px;flex-wrap:wrap}
+  .eventNav button{max-width:29%}
+  .entryActions small{flex:auto}
+}

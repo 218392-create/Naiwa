@@ -1,0 +1,1761 @@
+{
+  "nativeNames": {
+    "en": "English",
+    "zh": "中文",
+    "ms": "Bahasa Melayu",
+    "ko": "한국어",
+    "ja": "日本語"
+  },
+  "copy": {
+    "continueReg": [
+      "Continue",
+      "继续",
+      "Teruskan",
+      "계속",
+      "続ける"
+    ],
+    "securityQs": [
+      "Security questions",
+      "安全问题",
+      "Soalan keselamatan",
+      "보안 질문",
+      "秘密の質問"
+    ],
+    "chooseQ": [
+      "Choose a question",
+      "选择问题",
+      "Pilih soalan",
+      "질문 선택",
+      "質問を選択"
+    ],
+    "yourAnswer": [
+      "Your answer",
+      "你的答案",
+      "Jawapan anda",
+      "답변",
+      "回答"
+    ],
+    "answerHint": [
+      "Choose three different questions. Fill in all answers and vary them.",
+      "选三个不同的问题，填完所有答案，答案不能全相同。",
+      "Pilih tiga soalan berbeza. Isi semua jawapan dan jangan samakan semuanya.",
+      "다른 질문 세 개를 고르고 모두 답하세요. 답이 모두 같으면 안 됩니다.",
+      "異なる質問を3つ選び、すべてに回答してください。すべて同じ回答にはできません。"
+    ],
+    "answerLock": [
+      "Five failed attempts pause recovery for 15 minutes.",
+      "连续答错五次后，暂停安全问题找回 15 分钟。",
+      "Lima percubaan gagal menghentikan pemulihan selama 15 minit.",
+      "5회 실패하면 15분 동안 복구가 제한됩니다.",
+      "5回間違えると15分間復旧できません。"
+    ],
+    "badRecovery": [
+      "Couldn’t verify. Check your details or try again in 15 minutes.",
+      "验证未通过，请检查输入或 15 分钟后重试。",
+      "Pengesahan gagal. Semak butiran atau cuba selepas 15 minit.",
+      "인증 실패. 입력을 확인하거나 15분 후 다시 시도하세요.",
+      "確認できません。入力内容を確認するか15分後に再試行してください。"
+    ],
+    "sq0": [
+      "A childhood nickname?",
+      "童年时的一个外号？",
+      "Nama panggilan zaman kanak-kanak?",
+      "어릴 적 별명은?",
+      "子供の頃のあだ名は？"
+    ],
+    "sq1": [
+      "A toy you loved as a child?",
+      "小时候喜欢的玩具？",
+      "Mainan kegemaran semasa kecil?",
+      "어릴 때 좋아한 장난감은?",
+      "子供の頃に好きだったおもちゃは？"
+    ],
+    "sq2": [
+      "The first dish you learned to cook?",
+      "学会做的第一道菜？",
+      "Masakan pertama yang anda pelajari?",
+      "처음 배운 요리는?",
+      "初めて覚えた料理は？"
+    ],
+    "sq3": [
+      "A favourite childhood book?",
+      "童年喜欢的一本书？",
+      "Buku kegemaran semasa kecil?",
+      "어릴 때 좋아한 책은?",
+      "子供の頃に好きだった本は？"
+    ],
+    "sq4": [
+      "A place you played after school?",
+      "放学后常去玩的地方？",
+      "Tempat bermain selepas sekolah?",
+      "방과 후에 놀던 곳은?",
+      "放課後によく遊んだ場所は？"
+    ],
+    "sq5": [
+      "A snack you loved at school?",
+      "上学时喜欢的零食？",
+      "Snek kegemaran di sekolah?",
+      "학창 시절 좋아한 간식은?",
+      "学生時代に好きだったおやつは？"
+    ],
+    "sq6": [
+      "A memorable school trip destination?",
+      "印象深刻的学校旅行地点？",
+      "Destinasi lawatan sekolah yang diingati?",
+      "기억에 남는 수학여행지는?",
+      "思い出の遠足の行き先は？"
+    ],
+    "sq7": [
+      "A childhood dream job?",
+      "小时候梦想的职业？",
+      "Cita-cita semasa kecil?",
+      "어릴 적 장래 희망은?",
+      "子供の頃の夢の職業は？"
+    ],
+    "sq8": [
+      "A cartoon you watched growing up?",
+      "小时候看过的一部动画片？",
+      "Kartun yang ditonton semasa kecil?",
+      "어릴 때 본 만화는?",
+      "子供の頃に見たアニメは？"
+    ],
+    "sq9": [
+      "A game you played as a child?",
+      "小时候玩过的游戏？",
+      "Permainan semasa kecil?",
+      "어릴 때 하던 놀이는?",
+      "子供の頃に遊んだゲームは？"
+    ],
+    "askNaiwa": [
+      "Ask Naiwa",
+      "问问奶蛙",
+      "Tanya Naiwa",
+      "나이와에게 질문",
+      "ナイワに質問"
+    ],
+    "aiHi": [
+      "What would you like to practise? I can use this page and your progress.",
+      "想练什么？我可以结合当前页面和你的学习进度来讲解。",
+      "Apa yang ingin anda latih? Saya boleh merujuk halaman ini dan kemajuan anda.",
+      "현재 화면과 진도를 참고해 도와드릴게요.",
+      "この画面と進み具合に合わせてお手伝いします。"
+    ],
+    "aiQuiz": [
+      "I can see this exercise. Let’s try a hint first.",
+      "我看得到这道题。先给你一点提示吧！",
+      "Saya nampak soalan ini. Cuba petunjuk dahulu.",
+      "이 문제를 보고 힌트를 드릴게요.",
+      "この問題のヒントを出します。"
+    ],
+    "aiHint": [
+      "Give me a hint",
+      "给我提示",
+      "Beri petunjuk",
+      "힌트 주세요",
+      "ヒントをください"
+    ],
+    "aiMethod": [
+      "How should I approach this?",
+      "这道题怎么想？",
+      "Bagaimana caranya?",
+      "어떻게 풀까요?",
+      "どう考えればいい？"
+    ],
+    "aiWhy": [
+      "Explain my answer",
+      "讲讲我的答案",
+      "Jelaskan jawapan saya",
+      "제 답을 설명해 주세요",
+      "私の答えを解説して"
+    ],
+    "aiPlan": [
+      "What should I review?",
+      "我该复习什么？",
+      "Apa perlu diulang kaji?",
+      "무엇을 복습할까요?",
+      "何を復習すればいい？"
+    ],
+    "aiExplain": [
+      "Explain this with an example",
+      "举例讲解",
+      "Jelaskan dengan contoh",
+      "예시로 설명해 주세요",
+      "例を挙げて説明して"
+    ],
+    "aiPractice": [
+      "Quiz me",
+      "出一道练习题",
+      "Uji saya",
+      "문제를 내 주세요",
+      "練習問題を出して"
+    ],
+    "aiPlaceholder": [
+      "Ask about lessons or the site…",
+      "问我课程或网站用法…",
+      "Tanya tentang kelas atau laman…",
+      "수업이나 사이트에 대해 질문하세요…",
+      "レッスンや使い方を質問…"
+    ],
+    "aiGuide": [
+      "Site help",
+      "网站帮助",
+      "Bantuan laman",
+      "사용 안내",
+      "使い方"
+    ],
+    "aiAvatar": [
+      "How do I change my avatar?",
+      "怎么换头像？",
+      "Cara tukar avatar?",
+      "아바타를 어떻게 바꿔요?",
+      "アバターの変え方は？"
+    ],
+    "aiReview": [
+      "How do I clear mistakes?",
+      "怎么消除错题？",
+      "Cara memadam kesilapan?",
+      "오답은 언제 사라지나요?",
+      "間違いを消すには？"
+    ],
+    "aiCup": [
+      "How do I join the cup?",
+      "怎么参加周赛？",
+      "Cara sertai piala?",
+      "대회에 어떻게 참가해요?",
+      "カップに参加するには？"
+    ],
+    "aiSwitch": [
+      "How do I switch languages?",
+      "怎么切换语言？",
+      "Cara tukar bahasa?",
+      "언어를 어떻게 바꿔요?",
+      "言語を変えるには？"
+    ],
+    "aiPoints": [
+      "How can I earn XP?",
+      "怎么赚取 XP？",
+      "Cara dapat XP?",
+      "XP를 어떻게 얻어요?",
+      "XPを獲得するには？"
+    ],
+    "aiSend": [
+      "Send",
+      "发送",
+      "Hantar",
+      "보내기",
+      "送信"
+    ],
+    "aiError": [
+      "No reply. Please try again.",
+      "暂时无法回答，请重试。",
+      "Sila cuba lagi.",
+      "다시 시도해 주세요.",
+      "もう一度お試しください。"
+    ],
+    "aiLimit": [
+      "Please wait or try tomorrow if the daily limit was reached.",
+      "请稍候再试。若今日额度已用完，请明天再来。",
+      "Tunggu atau cuba esok jika had dicapai.",
+      "잠시 후 또는 내일 다시 시도하세요.",
+      "少し待つか、上限に達した場合は明日お試しください。"
+    ],
+    "aiPrivacy": [
+      "DeepSeek receives your chat, exercise and progress summary. AI can make mistakes.",
+      "提问时会将对话、题目和进度摘要发送给 DeepSeek。AI 可能出错。",
+      "DeepSeek menerima sembang, soalan dan ringkasan kemajuan. AI boleh silap.",
+      "대화, 문제와 진도 요약이 DeepSeek에 전송됩니다. AI는 틀릴 수 있어요.",
+      "会話、問題、進捗の概要をDeepSeekに送信します。AIは間違えることがあります。"
+    ],
+    "aiLeft": [
+      "{lang} left today",
+      "今天还可提问 {lang} 次",
+      "Baki hari ini {lang}",
+      "오늘 {lang}회 남음",
+      "本日残り{lang}回"
+    ],
+    "settings": [
+      "Language settings",
+      "语言设置",
+      "Tetapan bahasa",
+      "언어 설정",
+      "言語設定"
+    ],
+    "speak": [
+      "I speak",
+      "我使用的语言",
+      "Bahasa saya",
+      "사용 언어",
+      "使用する言語"
+    ],
+    "wantLearn": [
+      "I want to learn",
+      "我想学习",
+      "Saya ingin belajar",
+      "배울 언어",
+      "学びたい言語"
+    ],
+    "tip0": [
+      "Find who acts first. Follow the model to place the action and its object.",
+      "先找出动作的执行者，再按示例排列动作和对象。",
+      "Kenal pasti pelaku dahulu. Susun kata kerja dan objek mengikut contoh.",
+      "먼저 주어를 찾고 예문에 맞게 동사와 목적어를 배치하세요.",
+      "まず主語を探し、例文に合わせて動詞と目的語を並べましょう。"
+    ],
+    "tip1": [
+      "Compare the verb with its negative form. Look for a negative word or a changed ending.",
+      "对比肯定句和否定句，注意否定词的位置或词尾变化。",
+      "Bandingkan bentuk positif dan negatif. Perhatikan kata nafi atau perubahan akhiran.",
+      "긍정문과 부정문을 비교하고 부정어나 어미의 변화를 살펴보세요.",
+      "肯定文と比べて、否定語の位置や語尾の変化を確認しましょう。"
+    ],
+    "tip2": [
+      "These questions take yes or no answers. Listen for changes at the start or end of the sentence.",
+      "这些问题可用是或否回答。听一听句首和句尾的变化。",
+      "Soalan ini dijawab dengan ya atau tidak. Dengar perubahan di awal atau akhir ayat.",
+      "예 또는 아니요로 답하는 질문입니다. 문장의 시작과 끝을 들어 보세요.",
+      "はい、いいえで答える質問です。文頭や文末の変化を聞きましょう。"
+    ],
+    "tip3": [
+      "Keep the time phrase together. Follow the example to show when the action happens.",
+      "把时间短语放在一起，参考例句说明动作发生的时间。",
+      "Kekalkan frasa masa sebagai satu unit. Ikut contoh untuk menyatakan masa tindakan.",
+      "시간 표현을 묶어 예문에 따라 동작이 일어나는 때를 나타내세요.",
+      "時間の表現をひとまとまりにし、例文に沿っていつのことかを示しましょう。"
+    ],
+    "tip4": [
+      "Find the number and what it counts. Notice the unit or plural form used with each noun.",
+      "先找数量和名词，注意不同名词搭配的量词或复数形式。",
+      "Cari nombor dan kata nama. Perhatikan penjodoh bilangan atau bentuk jamak.",
+      "숫자와 세는 대상을 찾고 단위나 복수형을 확인하세요.",
+      "数と数える対象を探し、助数詞や複数形に注目しましょう。"
+    ],
+    "tip5": [
+      "Start with the person or thing. Look for the word meaning “very” before the description.",
+      "先说人或事物，再找出形容词前表示“很”的词。",
+      "Mulakan dengan orang atau benda. Cari perkataan yang bermaksud “sangat” sebelum kata sifat.",
+      "사람이나 사물을 먼저 놓고 형용사 앞에서 ‘아주’에 해당하는 말을 찾으세요.",
+      "人や物を先に置き、形容詞の前で「とても」に当たる語を探しましょう。"
+    ],
+    "en": [
+      "English",
+      "英语",
+      "Inggeris",
+      "영어",
+      "英語"
+    ],
+    "zh": [
+      "Mandarin",
+      "中文",
+      "Mandarin",
+      "중국어",
+      "中国語"
+    ],
+    "ms": [
+      "Malay",
+      "马来语",
+      "Melayu",
+      "말레이어",
+      "マレー語"
+    ],
+    "ko": [
+      "Korean",
+      "韩语",
+      "Korea",
+      "한국어",
+      "韓国語"
+    ],
+    "ja": [
+      "Japanese",
+      "日语",
+      "Jepun",
+      "일본어",
+      "日本語"
+    ],
+    "interface": [
+      "Display language",
+      "界面语言",
+      "Bahasa paparan",
+      "화면 언어",
+      "表示言語"
+    ],
+    "study": [
+      "Learning language",
+      "学习语言",
+      "Bahasa pembelajaran",
+      "학습 언어",
+      "学習言語"
+    ],
+    "learn": [
+      "Learn {lang}.",
+      "学习{lang}。",
+      "Belajar bahasa {lang}.",
+      "{lang} 배우기",
+      "{lang}を学ぼう。"
+    ],
+    "tag": [
+      "One game at a time.",
+      "玩一局，学一点。",
+      "Satu permainan sekali.",
+      "한 게임씩 즐겁게.",
+      "ゲームで少しずつ。"
+    ],
+    "home": [
+      "Home",
+      "首页",
+      "Utama",
+      "홈",
+      "ホーム"
+    ],
+    "lessons": [
+      "Lessons",
+      "课程",
+      "Pelajaran",
+      "수업",
+      "レッスン"
+    ],
+    "games": [
+      "Games",
+      "游戏",
+      "Permainan",
+      "게임",
+      "ゲーム"
+    ],
+    "review": [
+      "Review",
+      "复习",
+      "Ulang kaji",
+      "복습",
+      "復習"
+    ],
+    "profile": [
+      "Profile",
+      "我的",
+      "Profil",
+      "프로필",
+      "マイページ"
+    ],
+    "auth": [
+      "Log in",
+      "登录",
+      "Log masuk",
+      "로그인",
+      "ログイン"
+    ],
+    "start": [
+      "Start learning",
+      "开始学习",
+      "Mula belajar",
+      "학습 시작",
+      "学習を始める"
+    ],
+    "continue": [
+      "Continue learning",
+      "继续学习",
+      "Teruskan belajar",
+      "이어서 학습",
+      "学習を続ける"
+    ],
+    "loginStart": [
+      "Log in to start",
+      "登录开始",
+      "Log masuk untuk mula",
+      "로그인하고 시작",
+      "ログインして始める"
+    ],
+    "next": [
+      "Next",
+      "下一题",
+      "Seterusnya",
+      "다음",
+      "次へ"
+    ],
+    "prev": [
+      "Previous",
+      "上一个",
+      "Sebelumnya",
+      "이전",
+      "前へ"
+    ],
+    "word": [
+      "Next word",
+      "下一个词",
+      "Perkataan seterusnya",
+      "다음 단어",
+      "次の単語"
+    ],
+    "finishPlay": [
+      "Finish & play",
+      "完成并游戏",
+      "Selesai dan main",
+      "완료 후 게임",
+      "完了して遊ぶ"
+    ],
+    "close": [
+      "Close",
+      "关闭",
+      "Tutup",
+      "닫기",
+      "閉じる"
+    ],
+    "cancel": [
+      "Cancel",
+      "取消",
+      "Batal",
+      "취소",
+      "キャンセル"
+    ],
+    "save": [
+      "Save",
+      "保存",
+      "Simpan",
+      "저장",
+      "保存"
+    ],
+    "saving": [
+      "Saving…",
+      "保存中…",
+      "Menyimpan…",
+      "저장 중…",
+      "保存中…"
+    ],
+    "retry": [
+      "Try again",
+      "再试一次",
+      "Cuba lagi",
+      "다시 시도",
+      "もう一度"
+    ],
+    "quit": [
+      "Leave this round?",
+      "退出本局？",
+      "Keluar daripada pusingan ini?",
+      "게임을 나갈까요?",
+      "途中で終了しますか？"
+    ],
+    "lost": [
+      "This round will not be saved.",
+      "本局进度不会保存。",
+      "Pusingan ini tidak akan disimpan.",
+      "이번 기록은 저장되지 않아요.",
+      "この回の進み具合は保存されません。"
+    ],
+    "exit": [
+      "Leave",
+      "退出",
+      "Keluar",
+      "나가기",
+      "終了"
+    ],
+    "vocabulary": [
+      "Vocabulary",
+      "词汇",
+      "Kosa kata",
+      "어휘",
+      "単語"
+    ],
+    "grammar": [
+      "Grammar",
+      "语法",
+      "Tatabahasa",
+      "문법",
+      "文法"
+    ],
+    "topic": [
+      "Practice topic",
+      "练习主题",
+      "Topik latihan",
+      "연습 주제",
+      "練習テーマ"
+    ],
+    "topic0": [
+      "Greetings",
+      "日常问候",
+      "Sapaan",
+      "인사",
+      "あいさつ"
+    ],
+    "topic1": [
+      "Food & drinks",
+      "饮食",
+      "Makanan dan minuman",
+      "음식과 음료",
+      "食べ物と飲み物"
+    ],
+    "topic2": [
+      "Animals",
+      "动物",
+      "Haiwan",
+      "동물",
+      "動物"
+    ],
+    "topic3": [
+      "Numbers",
+      "数字",
+      "Nombor",
+      "숫자",
+      "数字"
+    ],
+    "topic4": [
+      "Daily actions",
+      "日常动作",
+      "Rutin harian",
+      "일상",
+      "日常の動作"
+    ],
+    "topic5": [
+      "Emotions",
+      "情绪",
+      "Emosi",
+      "감정",
+      "感情"
+    ],
+    "unit0": [
+      "Word order",
+      "基本语序",
+      "Susunan kata",
+      "어순",
+      "語順"
+    ],
+    "unit1": [
+      "Negatives",
+      "否定句",
+      "Ayat negatif",
+      "부정문",
+      "否定文"
+    ],
+    "unit2": [
+      "Yes or no?",
+      "疑问句",
+      "Ayat tanya",
+      "의문문",
+      "疑問文"
+    ],
+    "unit3": [
+      "Time expressions",
+      "时间表达",
+      "Ungkapan masa",
+      "시간 표현",
+      "時間表現"
+    ],
+    "unit4": [
+      "Counting things",
+      "数量表达",
+      "Bilangan",
+      "수량 표현",
+      "物の数え方"
+    ],
+    "unit5": [
+      "Describing things",
+      "形容词谓语",
+      "Kata sifat",
+      "형용사",
+      "形容詞"
+    ],
+    "lessonsInfo": [
+      "Pick a topic. Learn ten words.",
+      "选一个主题，学习十个词。",
+      "Pilih topik dan belajar sepuluh perkataan.",
+      "주제를 고르고 단어 열 개를 배워요.",
+      "テーマを選んで単語を10個学びましょう。"
+    ],
+    "patternInfo": [
+      "Choose a pattern to hear five examples.",
+      "选择一个句型，听五个例句。",
+      "Pilih pola untuk mendengar lima contoh.",
+      "문형을 골라 예문 다섯 개를 들어 보세요.",
+      "文型を選んで例文を5つ聞きましょう。"
+    ],
+    "patternPlay": [
+      "Choose a pattern. Build five sentences.",
+      "选择句型，完成五道拼句题。",
+      "Pilih pola dan bina lima ayat.",
+      "문형을 골라 문장 다섯 개를 완성하세요.",
+      "文型を選んで5つの文を作りましょう。"
+    ],
+    "listenWord": [
+      "Play pronunciation",
+      "播放发音",
+      "Dengar sebutan",
+      "발음 듣기",
+      "発音を聞く"
+    ],
+    "best": [
+      "Best",
+      "最佳",
+      "Terbaik",
+      "최고",
+      "ベスト"
+    ],
+    "play": [
+      "Play",
+      "开始游戏",
+      "Main",
+      "시작",
+      "遊ぶ"
+    ],
+    "pick": [
+      "Pick a game.",
+      "选个游戏吧。",
+      "Pilih permainan.",
+      "게임을 골라요.",
+      "ゲームを選ぼう。"
+    ],
+    "match": [
+      "Word match",
+      "单词配对",
+      "Padanan kata",
+      "단어 짝짓기",
+      "単語合わせ"
+    ],
+    "listen": [
+      "Listen & choose",
+      "听音选词",
+      "Dengar dan pilih",
+      "듣고 고르기",
+      "聞いて選ぶ"
+    ],
+    "fill": [
+      "Fill in the blank",
+      "选词填空",
+      "Isi tempat kosong",
+      "빈칸 채우기",
+      "穴埋め"
+    ],
+    "builder": [
+      "Sentence Builder",
+      "拼句挑战",
+      "Bina ayat",
+      "문장 만들기",
+      "文を作る"
+    ],
+    "grammarReview": [
+      "Grammar review",
+      "语法复习",
+      "Ulang kaji tatabahasa",
+      "문법 복습",
+      "文法の復習"
+    ],
+    "matchHelp": [
+      "Pair each word with its meaning.",
+      "把词语和释义配成一对。",
+      "Padankan kata dengan maksudnya.",
+      "단어와 뜻을 연결해요.",
+      "単語と意味を組み合わせよう。"
+    ],
+    "listenHelp": [
+      "Hear a word and choose its meaning.",
+      "听发音，选出正确释义。",
+      "Dengar dan pilih maksudnya.",
+      "듣고 뜻을 골라요.",
+      "聞こえた単語の意味を選ぼう。"
+    ],
+    "fillHelp": [
+      "Find the missing word.",
+      "找出句中缺少的词。",
+      "Cari perkataan yang hilang.",
+      "빠진 단어를 찾아요.",
+      "足りない言葉を見つけよう。"
+    ],
+    "builderHelp": [
+      "Put the tiles in order.",
+      "按顺序摆放词块。",
+      "Susun jubin mengikut urutan.",
+      "단어를 순서대로 놓아요.",
+      "言葉を順番に並べよう。"
+    ],
+    "xpRule": [
+      "+10 XP for each first-try answer.",
+      "每题首次答对得 10 XP。",
+      "+10 XP untuk jawapan betul kali pertama.",
+      "한 번에 맞히면 10 XP를 받아요.",
+      "一度で正解すると10 XP獲得。"
+    ],
+    "totalXP": [
+      "Total XP",
+      "累计经验",
+      "Jumlah XP",
+      "총 XP",
+      "合計 XP"
+    ],
+    "hint": [
+      "Meanings in {lang}",
+      "释义语言为{lang}",
+      "Maksud dalam bahasa {lang}",
+      "뜻은 {lang}로 표시",
+      "訳は{lang}で表示"
+    ],
+    "first": [
+      "Select a word on the left.",
+      "先选左边的词。",
+      "Pilih kata di sebelah kiri.",
+      "왼쪽 단어를 선택하세요.",
+      "左の単語を選ぼう。"
+    ],
+    "second": [
+      "Find its meaning on the right.",
+      "在右边找对应的意思。",
+      "Pilih maksud di sebelah kanan.",
+      "오른쪽에서 뜻을 찾으세요.",
+      "右から意味を選ぼう。"
+    ],
+    "matched": [
+      "All matched!",
+      "全部配对成功！",
+      "Semua sepadan!",
+      "모두 맞았어요!",
+      "すべて完成！"
+    ],
+    "correct": [
+      "Correct!",
+      "答对了！",
+      "Betul!",
+      "정답이에요!",
+      "正解！"
+    ],
+    "wrong": [
+      "Check the answer",
+      "看看正确答案",
+      "Semak jawapan",
+      "정답 확인",
+      "正解を確認"
+    ],
+    "heard": [
+      "What did Naiwa say?",
+      "奶蛙说了什么？",
+      "Apa yang Naiwa sebut?",
+      "나이와가 뭐라고 했나요?",
+      "ナイワは何と言った？"
+    ],
+    "audioFail": [
+      "Audio unavailable. Tap to retry or show the word.",
+      "音频暂不可用，点按重试或显示单词。",
+      "Audio tidak tersedia. Cuba lagi atau lihat perkataan.",
+      "소리를 재생할 수 없어요. 다시 시도하거나 단어를 보세요.",
+      "再生できません。再試行するか単語を表示してください。"
+    ],
+    "show": [
+      "Show word",
+      "显示单词",
+      "Lihat kata",
+      "단어 보기",
+      "単語を表示"
+    ],
+    "tray": [
+      "Tap the tiles in order",
+      "依次点击下方词块",
+      "Tekan jubin mengikut urutan",
+      "순서대로 눌러 보세요",
+      "順番にタップ"
+    ],
+    "undoHint": [
+      "Tap a word to remove it.",
+      "点击已选词块可移除。",
+      "Tekan kata untuk membuangnya.",
+      "선택한 단어를 누르면 빠져요.",
+      "選んだ言葉をタップして戻せます。"
+    ],
+    "clear": [
+      "Clear",
+      "清空",
+      "Kosongkan",
+      "지우기",
+      "クリア"
+    ],
+    "check": [
+      "Check answer",
+      "检查答案",
+      "Semak jawapan",
+      "정답 확인",
+      "答え合わせ"
+    ],
+    "streak": [
+      "Streak",
+      "连对",
+      "Berturut-turut",
+      "연속 정답",
+      "連続正解"
+    ],
+    "combo": [
+      "Combo",
+      "连击",
+      "Kombo",
+      "콤보",
+      "コンボ"
+    ],
+    "effects": [
+      "Game sounds",
+      "游戏音效",
+      "Bunyi permainan",
+      "게임 효과음",
+      "効果音"
+    ],
+    "on": [
+      "On",
+      "开",
+      "Hidup",
+      "켜짐",
+      "オン"
+    ],
+    "off": [
+      "Off",
+      "关",
+      "Mati",
+      "꺼짐",
+      "オフ"
+    ],
+    "result": [
+      "See results",
+      "查看成绩",
+      "Lihat keputusan",
+      "결과 보기",
+      "結果を見る"
+    ],
+    "perfect": [
+      "Perfect!",
+      "满分！",
+      "Sempurna!",
+      "완벽해요!",
+      "満点！"
+    ],
+    "great": [
+      "Great job!",
+      "太棒了！",
+      "Syabas!",
+      "잘했어요!",
+      "よくできました！"
+    ],
+    "done": [
+      "Round complete",
+      "本局完成",
+      "Pusingan selesai",
+      "게임 완료",
+      "終了！"
+    ],
+    "again": [
+      "Play again",
+      "再来一局",
+      "Main lagi",
+      "다시 하기",
+      "もう一度"
+    ],
+    "all": [
+      "All games",
+      "所有游戏",
+      "Semua permainan",
+      "모든 게임",
+      "ゲーム一覧"
+    ],
+    "accuracy": [
+      "Accuracy",
+      "正确率",
+      "Ketepatan",
+      "정확도",
+      "正答率"
+    ],
+    "hits": [
+      "First try",
+      "首次答对",
+      "Cubaan pertama",
+      "첫 시도 정답",
+      "一度で正解"
+    ],
+    "topStreak": [
+      "Best streak",
+      "最高连对",
+      "Rentetan terbaik",
+      "최고 연속 정답",
+      "最高連続正解"
+    ],
+    "reviewWrong": [
+      "Review mistakes",
+      "复习错题",
+      "Ulang kaji kesilapan",
+      "오답 복습",
+      "間違いを復習"
+    ],
+    "mistakes": [
+      "Mistakes",
+      "错题",
+      "Kesilapan",
+      "오답",
+      "間違い"
+    ],
+    "favorites": [
+      "Favorites",
+      "收藏",
+      "Kegemaran",
+      "즐겨찾기",
+      "お気に入り"
+    ],
+    "noFav": [
+      "Tap a heart on a word card to save it here.",
+      "轻点单词卡片上的爱心即可收藏。",
+      "Tekan hati pada kad untuk menyimpannya.",
+      "단어 카드의 하트를 눌러 저장하세요.",
+      "単語カードのハートで保存できます。"
+    ],
+    "empty": [
+      "No mistakes to review yet.",
+      "暂时没有需要复习的错题。",
+      "Belum ada kesilapan.",
+      "복습할 오답이 없어요.",
+      "まだ間違いはありません。"
+    ],
+    "twice": [
+      "Answer correctly in two separate rounds to clear a mistake.",
+      "在两轮复习中分别答对，即可清除错题。",
+      "Jawab betul dalam dua pusingan untuk mengeluarkannya.",
+      "두 번의 복습에서 맞히면 오답이 사라져요.",
+      "別々の復習で2回正解すると消えます。"
+    ],
+    "note": [
+      "Add a note",
+      "添加笔记",
+      "Tambah nota",
+      "메모 추가",
+      "メモを追加"
+    ],
+    "missed": [
+      "Missed",
+      "答错次数",
+      "Salah",
+      "틀린 횟수",
+      "間違えた回数"
+    ],
+    "add": [
+      "Add favorite",
+      "加入收藏",
+      "Tambah kegemaran",
+      "즐겨찾기 추가",
+      "お気に入りに追加"
+    ],
+    "remove": [
+      "Remove favorite",
+      "取消收藏",
+      "Buang kegemaran",
+      "즐겨찾기 삭제",
+      "お気に入りから削除"
+    ],
+    "learned": [
+      "Words learned",
+      "已学词汇",
+      "Kata dipelajari",
+      "배운 단어",
+      "学習済み"
+    ],
+    "progress": [
+      "Course progress",
+      "课程进度",
+      "Kemajuan",
+      "학습 진도",
+      "学習の進み具合"
+    ],
+    "patterns": [
+      "Grammar patterns practiced",
+      "已练习句型",
+      "Pola dipelajari",
+      "연습한 문형",
+      "練習した文型"
+    ],
+    "recent": [
+      "Recent games",
+      "最近游戏",
+      "Permainan terkini",
+      "최근 게임",
+      "最近のゲーム"
+    ],
+    "noGames": [
+      "Play a game to see your results here.",
+      "完成游戏后，成绩会显示在这里。",
+      "Main untuk melihat keputusan.",
+      "게임 후 기록이 표시돼요.",
+      "ゲーム後に結果が表示されます。"
+    ],
+    "nickname": [
+      "Nickname",
+      "昵称",
+      "Nama panggilan",
+      "닉네임",
+      "ニックネーム"
+    ],
+    "edit": [
+      "Edit nickname",
+      "修改昵称",
+      "Edit nama",
+      "닉네임 수정",
+      "ニックネームを編集"
+    ],
+    "logout": [
+      "Log out",
+      "退出登录",
+      "Log keluar",
+      "로그아웃",
+      "ログアウト"
+    ],
+    "register": [
+      "Create account",
+      "创建账号",
+      "Daftar",
+      "가입",
+      "アカウント作成"
+    ],
+    "reset": [
+      "Reset password",
+      "重置密码",
+      "Tetapkan semula kata laluan",
+      "비밀번호 재설정",
+      "パスワード再設定"
+    ],
+    "email": [
+      "Email",
+      "邮箱",
+      "E-mel",
+      "이메일",
+      "メール"
+    ],
+    "password": [
+      "Password",
+      "密码",
+      "Kata laluan",
+      "비밀번호",
+      "パスワード"
+    ],
+    "forgot": [
+      "Forgot password?",
+      "忘记密码？",
+      "Lupa kata laluan?",
+      "비밀번호 찾기",
+      "パスワードを忘れた場合"
+    ],
+    "emailError": [
+      "Enter a valid email address.",
+      "请输入有效邮箱。",
+      "Masukkan e-mel yang sah.",
+      "올바른 이메일을 입력하세요.",
+      "有効なメールを入力してください。"
+    ],
+    "pwError": [
+      "Use at least 6 characters.",
+      "密码至少 6 位。",
+      "Gunakan sekurang-kurangnya 6 aksara.",
+      "6자 이상 입력하세요.",
+      "6文字以上入力してください。"
+    ],
+    "send": [
+      "Send reset link",
+      "发送重置链接",
+      "Hantar pautan",
+      "링크 보내기",
+      "リンクを送信"
+    ],
+    "sent": [
+      "Check your inbox for a reset link.",
+      "请检查邮箱中的重置链接。",
+      "Semak e-mel anda.",
+      "이메일을 확인하세요.",
+      "メールを確認してください。"
+    ],
+    "fail": [
+      "Could not save. Check your connection and retry.",
+      "保存失败，请检查网络后重试。",
+      "Gagal menyimpan. Sila cuba lagi.",
+      "저장할 수 없어요. 연결을 확인하세요.",
+      "保存できません。接続を確認してください。"
+    ],
+    "accountExists": [
+      "Email already registered. Log in or reset your password.",
+      "邮箱已注册，请登录或重置密码。",
+      "E-mel berdaftar. Log masuk atau tetapkan semula kata laluan.",
+      "이미 가입된 이메일입니다. 로그인하거나 비밀번호를 변경하세요.",
+      "登録済みです。ログインするかパスワードを再設定してください。"
+    ],
+    "invalidLogin": [
+      "Check your email and password.",
+      "请检查邮箱和密码。",
+      "Semak e-mel dan kata laluan.",
+      "이메일과 비밀번호를 확인하세요.",
+      "メールとパスワードを確認してください。"
+    ],
+    "tryLater": [
+      "Please try again later.",
+      "请稍后再试。",
+      "Cuba lagi nanti.",
+      "잠시 후 다시 시도하세요.",
+      "後でもう一度お試しください。"
+    ],
+    "network": [
+      "Check your connection and try again.",
+      "请检查网络后重试。",
+      "Semak sambungan dan cuba lagi.",
+      "인터넷 연결을 확인하고 다시 시도하세요.",
+      "ネットワークを確認してください。"
+    ],
+    "sync": [
+      "Sync unavailable. Check your connection or the demo expiry.",
+      "无法同步，请检查网络或演示有效期。",
+      "Semak sambungan atau tempoh demo.",
+      "연결 또는 데모 기간을 확인하세요.",
+      "接続またはデモ期限を確認してください。"
+    ],
+    "adminRole": [
+      "Admin",
+      "管理员",
+      "Pentadbir",
+      "관리자",
+      "管理者"
+    ],
+    "adminPanel": [
+      "Admin dashboard",
+      "管理面板",
+      "Panel pentadbir",
+      "관리 대시보드",
+      "管理ダッシュボード"
+    ],
+    "readOnly": [
+      "Site overview · Read only",
+      "全站概况 · 只读",
+      "Ringkasan laman · Baca sahaja",
+      "사이트 통계 · 읽기 전용",
+      "サイト統計 · 閲覧専用"
+    ],
+    "stat_accounts": [
+      "Registered accounts",
+      "注册账号数",
+      "Akaun berdaftar",
+      "등록 계정",
+      "登録アカウント"
+    ],
+    "stat_games": [
+      "Games completed",
+      "累计完成局数",
+      "Permainan selesai",
+      "완료한 게임",
+      "完了したゲーム"
+    ],
+    "stat_active": [
+      "Players · Last 7 days",
+      "近 7 天游戏玩家",
+      "Pemain · 7 hari lepas",
+      "최근 7일 플레이어",
+      "過去7日間のプレイヤー"
+    ],
+    "stat_requests": [
+      "AI requests today",
+      "今日 AI 请求",
+      "Permintaan AI hari ini",
+      "오늘의 AI 요청",
+      "今日のAIリクエスト"
+    ],
+    "byGame": [
+      "Games by mode",
+      "各游戏完成情况",
+      "Permainan mengikut mod",
+      "모드별 게임",
+      "モード別のゲーム"
+    ],
+    "statsNote": [
+      "Review rounds excluded. AI requests reset at midnight in Malaysia.",
+      "不含复习局。AI 请求数按马来西亚时间零点重置。",
+      "Tidak termasuk ulang kaji. Kiraan AI bermula semula pada tengah malam Malaysia.",
+      "복습 제외. AI 요청 수는 말레이시아 자정에 초기화됩니다.",
+      "復習を除く。AIリクエストはマレーシア時間の午前0時にリセット。"
+    ],
+    "statsOK": [
+      "Statistics synced",
+      "统计已同步",
+      "Statistik disegerakkan",
+      "통계 동기화 완료",
+      "統計を同期済み"
+    ],
+    "verifyTitle": [
+      "Verify your email",
+      "验证邮箱",
+      "Sahkan e-mel anda",
+      "이메일 인증",
+      "メールアドレスを確認"
+    ],
+    "verifyPending": [
+      "Your email is not verified yet.",
+      "邮箱尚未验证。",
+      "E-mel belum disahkan.",
+      "아직 인증되지 않았습니다.",
+      "まだ確認されていません。"
+    ],
+    "verifyFailed": [
+      "Could not complete verification. Please try again.",
+      "验证未完成，请重试。",
+      "Pengesahan gagal. Sila cuba lagi.",
+      "인증에 실패했습니다. 다시 시도하세요.",
+      "確認できません。もう一度お試しください。"
+    ],
+    "verifySteps": [
+      "Check Spam too. Open the link, select “Complete verification”, then return here.",
+      "也请检查垃圾邮件。打开邮件链接，点击「Complete verification」，再回到这里。",
+      "Semak Spam juga. Buka pautan, pilih “Complete verification”, kemudian kembali ke sini.",
+      "스팸함도 확인하세요. 링크에서 “Complete verification”을 누른 뒤 돌아오세요.",
+      "迷惑メールも確認してください。リンクを開き「Complete verification」を押してから戻ってください。"
+    ],
+    "verificationSent": [
+      "Check your inbox, then confirm below.",
+      "请查收邮件，完成后点击下方确认。",
+      "Semak e-mel dan sahkan di bawah.",
+      "이메일 확인 후 아래에서 확인하세요.",
+      "メールを確認して下のボタンを押してください。"
+    ],
+    "sendVerify": [
+      "Send verification email",
+      "发送验证邮件",
+      "Hantar e-mel pengesahan",
+      "인증 메일 보내기",
+      "確認メールを送信"
+    ],
+    "checkVerify": [
+      "I verified",
+      "已完成验证",
+      "Saya sudah sahkan",
+      "인증 완료",
+      "確認しました"
+    ],
+    "retryRole": [
+      "Retry access check",
+      "重新检查权限",
+      "Semak akses semula",
+      "권한 다시 확인",
+      "権限を再確認"
+    ],
+    "refresh": [
+      "Refresh",
+      "刷新",
+      "Muat semula",
+      "새로고침",
+      "更新"
+    ],
+    "wait": [
+      "Loading…",
+      "加载中…",
+      "Memuatkan…",
+      "불러오는 중…",
+      "読み込み中…"
+    ],
+    "local": [
+      "Local preview",
+      "本地预览",
+      "Pratonton tempatan",
+      "로컬 미리보기",
+      "ローカルプレビュー"
+    ],
+    "events": [
+      "Events",
+      "活动",
+      "Acara",
+      "이벤트",
+      "イベント"
+    ],
+    "podiumInfo": [
+      "The top three scoring places earn a title while they hold their rank.",
+      "有得分且排在前三名的玩家将获得随排名变化的专属称号。",
+      "Tiga tempat teratas dengan mata menerima gelaran selagi kedudukan dikekalkan.",
+      "득점한 상위 3명은 순위를 유지하는 동안 칭호를 받아요.",
+      "得点のある上位3位までのプレイヤーには順位に応じた称号がつきます。"
+    ],
+    "podium1": [
+      "Cup leader",
+      "领跑者",
+      "Pendahulu",
+      "선두",
+      "首位"
+    ],
+    "podium2": [
+      "Runner-up",
+      "第二名",
+      "Naib juara",
+      "2위",
+      "2位"
+    ],
+    "podium3": [
+      "Third place",
+      "第三名",
+      "Tempat ketiga",
+      "3위",
+      "3位"
+    ],
+    "challenges": [
+      "Challenges",
+      "挑战",
+      "Cabaran",
+      "도전",
+      "チャレンジ"
+    ],
+    "cup": [
+      "Naiwa Cup",
+      "Naiwa 杯",
+      "Piala Naiwa",
+      "나이와 컵",
+      "ナイワカップ"
+    ],
+    "weekly": [
+      "Weekly event",
+      "每周活动",
+      "Acara mingguan",
+      "주간 이벤트",
+      "週間イベント"
+    ],
+    "endsIn": [
+      "Ends in {lang}",
+      "剩余 {lang}",
+      "Tamat dalam {lang}",
+      "종료까지 {lang}",
+      "残り {lang}"
+    ],
+    "dayShort": [
+      "d",
+      "天",
+      "h",
+      "일",
+      "日"
+    ],
+    "cupIntro": [
+      "Play all four games in any language. Your best score in each counts toward your rank.",
+      "任选语言参加四项游戏，每项最高分计入排名。",
+      "Main empat permainan dalam mana-mana bahasa. Markah terbaik setiap permainan menentukan kedudukan.",
+      "어떤 언어로든 네 게임에 도전하세요. 각 게임의 최고점으로 순위가 정해져요.",
+      "好きな言語で4つのゲームに挑戦。各ゲームの最高点の合計で順位が決まります。"
+    ],
+    "cupGoal": [
+      "Score in all four to earn",
+      "四项都得分可获",
+      "Dapatkan mata dalam keempat-empatnya untuk meraih",
+      "네 게임에서 모두 득점하면",
+      "全4種目で得点すると"
+    ],
+    "joinCup": [
+      "Join the cup",
+      "报名参赛",
+      "Sertai piala",
+      "대회 참가",
+      "参加する"
+    ],
+    "anonymous": [
+      "Ranked under a player code",
+      "以匿名代号上榜",
+      "Kod pemain digunakan untuk kedudukan",
+      "참가자 코드로 표시",
+      "匿名コードで掲載"
+    ],
+    "cupGames": [
+      "Cup games",
+      "赛事项目",
+      "Permainan piala",
+      "대회 게임",
+      "カップ種目"
+    ],
+    "cupScore": [
+      "Cup score",
+      "赛事得分",
+      "Markah piala",
+      "대회 점수",
+      "カップ得点"
+    ],
+    "cupRule": [
+      "10 points per correct answer. Bonuses and review rounds do not affect rank.",
+      "每答对一题得 10 分，奖励和复习不计入排名。",
+      "10 mata bagi setiap jawapan betul. Bonus dan ulang kaji tidak dikira.",
+      "정답당 10점입니다. 보너스와 복습은 순위에 반영되지 않아요.",
+      "1問正解で10点。ボーナスと復習は順位に含まれません。"
+    ],
+    "cupComplete": [
+      "Cup complete",
+      "赛事已完成",
+      "Piala selesai",
+      "대회 완료",
+      "全種目クリア"
+    ],
+    "daily": [
+      "Daily challenge",
+      "每日挑战",
+      "Cabaran harian",
+      "오늘의 도전",
+      "デイリーチャレンジ"
+    ],
+    "dailyGoal": [
+      "Get {lang} correct in one round.",
+      "一局答对至少 {lang} 题。",
+      "Jawab {lang} soalan dengan betul dalam satu pusingan.",
+      "한 판에 {lang}문제를 맞혀 보세요.",
+      "1回で{lang}問正解しよう。"
+    ],
+    "dailyReset": [
+      "Resets at midnight (MYT)",
+      "马来西亚时间零点刷新",
+      "Ditetapkan semula pada tengah malam (MYT)",
+      "말레이시아 자정에 초기화",
+      "マレーシア時間の午前0時に更新"
+    ],
+    "won": [
+      "Reward earned",
+      "奖励已到账",
+      "Ganjaran diterima",
+      "보상 획득",
+      "報酬獲得"
+    ],
+    "goDaily": [
+      "Play challenge",
+      "开始挑战",
+      "Mula cabaran",
+      "도전하기",
+      "挑戦する"
+    ],
+    "leaderboard": [
+      "Leaderboard",
+      "排行榜",
+      "Kedudukan",
+      "순위표",
+      "ランキング"
+    ],
+    "player": [
+      "Player",
+      "选手",
+      "Pemain",
+      "참가자",
+      "プレイヤー"
+    ],
+    "players": [
+      "{lang} players",
+      "{lang} 人参赛",
+      "{lang} pemain",
+      "참가자 {lang}명",
+      "参加者 {lang}人"
+    ],
+    "mine": [
+      "You",
+      "你",
+      "Anda",
+      "나",
+      "あなた"
+    ],
+    "yourRank": [
+      "Your rank",
+      "我的排名",
+      "Kedudukan anda",
+      "내 순위",
+      "あなたの順位"
+    ],
+    "viewAll": [
+      "View all",
+      "查看全部",
+      "Lihat semua",
+      "전체 보기",
+      "すべて見る"
+    ],
+    "noPlayers": [
+      "No entries yet. Be the first to join this week.",
+      "还没有人参赛，来做本周第一位选手吧。",
+      "Belum ada peserta. Jadi peserta pertama minggu ini.",
+      "아직 참가자가 없어요. 이번 주 첫 참가자가 되어 보세요.",
+      "参加者はまだいません。今週最初の一人になろう。"
+    ],
+    "boardFail": [
+      "Could not load the rankings.",
+      "排行榜加载失败。",
+      "Kedudukan gagal dimuatkan.",
+      "순위를 불러올 수 없어요.",
+      "ランキングを読み込めませんでした。"
+    ],
+    "samplePlayers": [
+      "Preview with simulated opponents",
+      "试玩版使用模拟对手",
+      "Pratonton dengan lawan simulasi",
+      "모의 상대와 미리 보기",
+      "対戦相手はデモ用です"
+    ],
+    "badges": [
+      "Badges",
+      "成就",
+      "Lencana",
+      "배지",
+      "バッジ"
+    ],
+    "debut": [
+      "First steps",
+      "初露锋芒",
+      "Langkah pertama",
+      "첫걸음",
+      "はじめの一歩"
+    ],
+    "debutInfo": [
+      "Finish your first game.",
+      "完成第一局游戏。",
+      "Habiskan permainan pertama.",
+      "첫 게임을 끝내세요.",
+      "初めてゲームを終える。"
+    ],
+    "ace": [
+      "Perfect round",
+      "完美一局",
+      "Pusingan sempurna",
+      "만점",
+      "パーフェクト"
+    ],
+    "aceInfo": [
+      "Answer every question correctly in one game.",
+      "一局游戏全部答对。",
+      "Jawab semua soalan dengan betul dalam satu permainan.",
+      "한 게임에서 모두 맞히세요.",
+      "1回のゲームで全問正解する。"
+    ],
+    "tenStreak": [
+      "On a roll",
+      "势如破竹",
+      "Rentak hebat",
+      "연속 정답",
+      "絶好調"
+    ],
+    "tenStreakInfo": [
+      "Get 10 right in a row in one game.",
+      "一局连续答对 10 题。",
+      "Jawab 10 soalan berturut-turut dengan betul.",
+      "한 게임에서 10문제를 연속으로 맞히세요.",
+      "1回のゲームで10問連続正解する。"
+    ],
+    "dailyWin": [
+      "Daybreak",
+      "每日之星",
+      "Bintang harian",
+      "오늘의 별",
+      "今日の星"
+    ],
+    "dailyWinInfo": [
+      "Complete a daily challenge.",
+      "完成一次每日挑战。",
+      "Selesaikan cabaran harian.",
+      "오늘의 도전을 완료하세요.",
+      "デイリーチャレンジを達成する。"
+    ],
+    "cupWin": [
+      "All-rounder",
+      "全能选手",
+      "Serba boleh",
+      "만능 선수",
+      "オールラウンダー"
+    ],
+    "cupWinInfo": [
+      "Score in all four games in one weekly cup.",
+      "一周内在四项赛事中都获得分数。",
+      "Dapatkan mata dalam empat permainan dalam satu piala.",
+      "한 주간 대회의 네 게임에서 모두 득점하세요.",
+      "週間カップの全4種目で得点する。"
+    ],
+    "newBadge": [
+      "New badge",
+      "新成就",
+      "Lencana baharu",
+      "새 배지",
+      "新しいバッジ"
+    ],
+    "unlocked": [
+      "Unlocked",
+      "已解锁",
+      "Dibuka",
+      "획득",
+      "獲得済み"
+    ],
+    "locked": [
+      "Locked",
+      "未解锁",
+      "Terkunci",
+      "미획득",
+      "未獲得"
+    ],
+    "rewards": [
+      "Rewards",
+      "奖励",
+      "Ganjaran",
+      "보상",
+      "報酬"
+    ],
+    "available": [
+      "Available XP",
+      "可用积分",
+      "XP tersedia",
+      "사용 가능 XP",
+      "使えるXP"
+    ],
+    "closet": [
+      "Choose an avatar for your profile and the leaderboard. Spending XP keeps your lifetime total and cup score intact.",
+      "兑换头像后可在个人页和排行榜展示。兑换不影响累计积分和赛事得分。",
+      "Pilih avatar untuk profil dan kedudukan. Jumlah XP dan markah piala kekal selepas penebusan.",
+      "프로필과 순위표에 쓸 아바타를 고르세요. 교환해도 누적 XP와 대회 점수는 유지돼요.",
+      "プロフィールとランキングのアバターを選択。交換しても累計XPとカップ得点は変わりません。"
+    ],
+    "classic": [
+      "Classic Naiwa",
+      "经典奈娃",
+      "Naiwa klasik",
+      "기본 나이와",
+      "いつものナイワ"
+    ],
+    "scout": [
+      "Trail scout",
+      "探险家",
+      "Penjelajah",
+      "탐험가",
+      "探検家"
+    ],
+    "starKid": [
+      "Pop star",
+      "闪耀明星",
+      "Bintang pop",
+      "팝스타",
+      "ポップスター"
+    ],
+    "royal": [
+      "Cup royalty",
+      "冠军之冠",
+      "Juara piala",
+      "왕관",
+      "王冠"
+    ],
+    "redeem": [
+      "Redeem",
+      "兑换",
+      "Tebus",
+      "교환",
+      "交換"
+    ],
+    "equip": [
+      "Use avatar",
+      "使用头像",
+      "Guna avatar",
+      "사용하기",
+      "使う"
+    ],
+    "wearing": [
+      "In use",
+      "使用中",
+      "Sedang digunakan",
+      "사용 중",
+      "使用中"
+    ],
+    "needXP": [
+      "{lang} XP to go",
+      "还需 {lang} XP",
+      "Perlu {lang} XP lagi",
+      "{lang} XP 더 필요",
+      "あと{lang} XP"
+    ],
+    "buyPrize": [
+      "Spend {lang} XP and use this avatar?",
+      "花费 {lang} XP 兑换并使用此头像？",
+      "Tebus dan guna avatar ini dengan {lang} XP?",
+      "{lang} XP로 이 아바타를 교환하고 사용할까요?",
+      "{lang} XPでこのアバターに交換して使いますか？"
+    ],
+    "joinRank": [
+      "Join this week’s cup to see your rank.",
+      "报名本周赛事后即可查看你的排名。",
+      "Sertai piala minggu ini untuk melihat kedudukan anda.",
+      "이번 주 대회에 참가하면 내 순위를 볼 수 있어요.",
+      "今週のカップに参加して自分の順位を確認しよう。"
+    ]
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "name": "naiwa",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "lint": "oxlint src functions/index.cjs functions/recovery.cjs functions/access.cjs functions/tutor.cjs functions/guide.cjs tools vite.config.js",
+    "test": "node tools/test.mjs && node tools/acceptance.mjs && node tools/game-tests.mjs && node tools/event-tests.mjs && node tools/tutor-tests.cjs && node tools/render-games.mjs",
+    "preview": "vite preview",
+    "emulators": "firebase emulators:start --only auth,firestore,functions --project demo-naiwa",
+    "seed": "node tools/seed.cjs"
+  },
+  "dependencies": {
+    "firebase": "^13.4.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@types/react": "^19.3.0",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.1.2",
+    "firebase-tools": "^15.37.0",
+    "oxlint": "^1.90.0",
+    "vite": "^8.3.6"
+  }
+}

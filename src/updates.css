@@ -1,0 +1,27 @@
+.streak button{border-bottom:1px solid;padding:8px 0;font-size:16px}
+
+.streak{margin:-12px 0 16px;font-size:16px}
+.streak span{border-radius:99px;padding:6px 14px;background:#e9e6da}
+.streak .hit{background:#b8e985;animation:comboPop .3s ease-out}
+.streak .miss{background:#ffbeae;animation:comboShake .25s ease-out}
+@keyframes comboPop{50%{transform:scale(1.14) rotate(-3deg)}}
+@keyframes comboShake{25%,75%{transform:translateX(4px)}50%{transform:translateX(-4px)}}
+@media(max-width:600px){
+ .panel .tabs{gap:6px}
+ .panel .tabs button{padding:10px 9px;font-size:14px;min-height:44px}
+ .panel .choice{min-height:48px;padding:11px 7px;overflow-wrap:anywhere}
+ .panel .pairs{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+ .profile .pick>div:last-child{min-width:0;overflow-wrap:anywhere}
+ .profile .review span{min-width:0}
+ .profile .review b{white-space:nowrap}
+ .panel .feedback{flex-wrap:wrap}
+ .panel .feedback span{flex:1;min-width:130px}
+
+ .auth input,.entry input{font-size:16px}
+.streak button{min-height:44px}
+
+ .panel .card{padding:22px 14px}
+ .panel .tray,.panel .tiles{gap:6px}
+ .panel .tray button,.panel .tiles button{padding:8px 10px;min-height:46px}
+}
+@media(prefers-reduced-motion:reduce){.streak span{animation:none}}
